@@ -1,0 +1,13 @@
+feature,importance
+contract_type,0.8164614
+num_products,0.034059793
+tenure,0.025970532
+monthly_charges,0.023594571
+support_calls,0.02178388
+internet_service,0.01711333
+total_charges,0.014878251
+gender,0.010820205
+payment_delay_days,0.009685723
+payment_method,0.008700368
+usage_gb,0.0085654445
+avg_call_duration,0.008366627
